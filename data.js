@@ -9,8 +9,8 @@
 
 window.SITE = {
   /* --- Identity ---------------------------------------------------------- */
-  firstName: "Your",
-  lastName: "Name",
+  firstName: "Nil",
+  lastName: "March",
   // Shown in the hero under your name. Each item is separated by a "|".
   headline: ["Your Role or Degree", "Your Focus Area"],
   intro:
