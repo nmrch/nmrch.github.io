@@ -12,67 +12,58 @@ window.SITE = {
   firstName: "Nil",
   lastName: "March",
   // Shown in the hero under your name. Each item is separated by a "|".
-  headline: ["Your Role or Degree", "Your Focus Area"],
+  headline: ["Computer Engineering Student", "Software & Cybersecurity"],
   intro:
-    "One or two sentences about who you are, what you study or work on, and what you like to build. Keep it short: this is the first thing people read.",
+    "Second-year Computer Engineering student at the University of Lleida, passionate about physics, programming, software and cybersecurity.",
 
   // Used for the page title and search engines.
-  description: "Portfolio of Your Name: projects, experience and contact.",
+  description: "Portfolio of Nil March, Computer Engineering student at the University of Lleida: projects, experience and contact.",
 
   /* --- Small details ----------------------------------------------------- */
   // Short status line shown above your name (optional).
-  status: "Available for work",
+  status: "Lleida, Spain",
   // Clock in the corner readout. tz is an IANA time zone name.
-  clock: { tz: "Europe/Madrid", city: "Your City" },
+  clock: { tz: "Europe/Madrid", city: "Lleida" },
 
   /* --- Links ------------------------------------------------------------- */
-  email: "you@example.com",
+  email: "nilmarch9@gmail.com",
   links: [
-    { name: "github", url: "https://github.com/your-username" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/your-profile/" },
+    { name: "github", url: "https://github.com/nmrch" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/nil-march-937b503b0/" },
   ],
 
   /* --- About: one string per paragraph ----------------------------------- */
   about: [
-    "First paragraph. Who you are and what you are focused on right now.",
-    "Second paragraph. What you like building, the tools you reach for, the kind of problems you enjoy.",
-    "Third paragraph. Something personal: a hobby, an interest, what you do away from the keyboard.",
+    "I'm a second-year Computer Engineering student at the University of Lleida, building my foundations in algorithms, computational thinking and programming logic.",
+    "I work with Python, Java, C/C++ and Go, and I like Linux and hardware too: I've set up a Raspberry Pi as a local server.",
+    "Catalan and Spanish are my native languages, I'm fully proficient in English, and I'm currently learning Japanese.",
   ],
 
   /* --- Education --------------------------------------------------------- */
   education: [
     {
-      start: "Sep 2024",
-      end: "Jun 2028",
-      title: "Your Degree",
-      org: "Your University",
-      listLabel: "Coursework", // optional
-      list: ["Course One", "Course Two", "Course Three", "Course Four"], // optional
+      start: "Sep 2025",
+      end: "Jun 2029 (expected)",
+      title: "BSc in Computer Science",
+      org: "University of Lleida (UdL), Lleida",
+    },
+    {
+      end: "Graduated 2025",
+      title: "Upper Secondary Education (Batxillerat)",
+      org: "IES La Serra, Mollerussa",
+      listLabel: "Track and research project",
+      list: ["Science and Technology", "Intel·ligència Artificial i Machine Learning"],
     },
   ],
 
   /* --- Experience: newest first ------------------------------------------ */
   experience: [
     {
-      start: "Jan 2026",
-      end: "Present",
-      current: true, // adds the "current" badge
-      title: "Your Job Title",
-      org: "Company, City",
-      bullets: [
-        "What you did, in one line. Start with a verb.",
-        "Another thing you built, maintained or improved.",
-      ],
-    },
-    {
-      start: "Jun 2025",
-      end: "Sep 2025",
-      title: "Previous Job Title",
-      org: "Company, City",
-      bullets: [
-        "What you did there.",
-        "Something measurable if you have it.",
-      ],
+      start: "Jun 2026",
+      end: "Aug 2026",
+      title: "Coding Camp Instructor",
+      org: "Algorithmics, Lleida",
+      bullets: ["Taught coding camps with Roblox Studio, Python, Blender and Unity."],
     },
   ],
 
@@ -82,41 +73,35 @@ window.SITE = {
   projects: [
     {
       featured: true,
-      name: "Featured Project",
-      award: "1st place — Some Hackathon 2026",
+      name: "Rodi Vision",
+      award: "Winner — HackEPS 2026",
+      context: "Team project for the Rodi Motor Services challenge.",
       summary:
-        "A few sentences on what the project is, who it is for and why it matters. This is your strongest piece of work, so give it room.",
+        "A mobile web app for checking a car in at the workshop. The mechanic uses a phone to read the tyres and record the car's damage, and gets a quick diagnosis to confirm.",
       highlights: [
-        { title: "Highlight one", text: "A concrete, interesting detail about how it works." },
-        { title: "Highlight two", text: "Another detail: a technique, a result, a number." },
-        { title: "Highlight three", text: "What comes out the other end." },
+        { title: "Tyre reading", text: "Reads the size and age of a tyre from a photo of its sidewall." },
+        { title: "Tread depth", text: "Measures tyre wear with the iPhone's Face ID depth sensor." },
+        { title: "Damage report", text: "Finds damage in a 360° video of the car and shows it in 3D." },
       ],
-      team: [
-        { name: "Teammate One", url: "https://github.com/teammate" },
-        { name: "Your Name" },
-      ],
-      stack: ["Python", "FastAPI", "React"],
-      repo: "https://github.com/your-username/featured-project",
+      stack: ["Python", "TypeScript", "React"],
     },
     {
-      name: "Project Two",
-      context: "Where or why it was built (hackathon, course, side project).",
-      summary: "What it does and the interesting part of how it does it.",
-      stack: ["Go", "CLI"],
-      repo: "https://github.com/your-username/project-two",
+      name: "SeeSay",
+      context: "Team project at LauzHack 2026.",
+      summary:
+        "A desktop app that reads documents aloud and explains them, for people with low vision. It works with hand gestures and voice.",
+      stack: ["Go", "TypeScript", "React", "Python"],
+      repo: "https://github.com/IsaacIbanez/seesay",
     },
     {
-      name: "Project Three",
-      summary: "What it does and the interesting part of how it does it.",
-      stack: ["TypeScript", "Node.js"],
-      repo: "https://github.com/your-username/project-three",
+      name: "Raspberry Pi server",
+      summary: "Configured a Raspberry Pi as a local server using a Linux environment.",
+      stack: ["Raspberry Pi", "Linux"],
     },
     {
-      name: "Project Four",
-      award: "Special Mention — Somewhere",
-      summary: "What it does and the interesting part of how it does it.",
-      stack: ["Python", "Algorithms"],
-      repo: "https://github.com/your-username/project-four",
+      name: "HackEPS 2025",
+      context: "Hackathon in Lleida.",
+      summary: "My first HackEPS, one year before winning it.",
     },
   ],
 
@@ -132,18 +117,16 @@ window.SITE = {
 
   /* --- Skills ------------------------------------------------------------ */
   skills: [
-    { label: "Languages", items: ["Python", "Go", "C", "JavaScript", "SQL", "Bash"] },
-    { label: "Tools", items: ["Git", "Docker", "Neovim", "VS Code"] },
-    { label: "Systems", items: ["Linux", "Raspberry Pi"] },
-    { label: "Spoken languages", items: ["Language (native)", "English (C1)"] },
+    { label: "Languages", items: ["Python", "Java", "C/C++", "Go"] },
+    { label: "Systems", items: ["Linux (system administration)", "Raspberry Pi (hardware integration)"] },
+    { label: "Tools", items: ["Roblox Studio", "Unity", "Blender"] },
+    { label: "Soft skills", items: ["Collaborative teamwork", "Rapid learner", "Critical thinking"] },
+    { label: "Spoken languages", items: ["Catalan (native)", "Spanish (native)", "English (full professional)", "Japanese (elementary)"] },
   ],
 
   /* --- Certifications ---------------------------------------------------- */
-  certifications: [
-    { status: "Certified", title: "Certification Name", org: "Issuer" },
-    { status: "In progress", title: "Another Certification", org: "Issuer" },
-  ],
+  certifications: [],
 
   /* --- Contact ----------------------------------------------------------- */
-  contactNote: "Email is the fastest way to reach me.",
+  contactNote: "Want to get in touch? Send me an email.",
 };
