@@ -44,7 +44,7 @@ window.SITE = {
     {
       start: "Sep 2025",
       end: "Jun 2029 (expected)",
-      title: "BSc in Computer Science",
+      title: "Bachelor's Degree in Computer Engineering",
       org: "University of Lleida (UdL), Lleida",
     },
     {
